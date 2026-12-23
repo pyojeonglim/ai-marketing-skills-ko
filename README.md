@@ -43,23 +43,19 @@
 
 스킬은 서로를 참조하며 공유 컨텍스트를 토대로 쌓입니다. **`product-marketing`이 기초**입니다 — 다른 모든 스킬은 무언가를 하기 전에 먼저 이 스킬을 확인해 제품·고객·포지셔닝을 이해합니다.
 
-```mermaid
-flowchart TD
-    PM["<b>product-marketing</b><br/><i>(read by all other skills first)</i>"]
+```text
+product-marketing  (모든 스킬이 먼저 읽는 기초 컨텍스트)
+│
+├─ SEO & Content      : seo-audit · ai-seo · site-architecture · programmatic-seo · schema · content-strategy · aso · link-building
+├─ CRO                : cro · signup · onboarding · popups · paywalls
+├─ Content & Copy     : copywriting · copy-editing · cold-email · emails · social · video · image · sms
+├─ Paid & Measurement : ads · ad-creative · ab-testing · analytics
+├─ Growth & Retention : referrals · free-tools · churn-prevention · community-marketing · lead-magnets · co-marketing
+├─ Sales & GTM        : revops · sales-enablement · launch · pricing · competitors · competitor-profiling · directory-submissions · prospecting
+└─ Strategy           : marketing-ideas · marketing-psychology · customer-research · reverse-engineer-marketing
 
-    PM --> SEO & CRO & CC & PAID & GR & GTM & STRAT
-
-    SEO["<b>SEO &amp; Content</b><br/><br/>seo-audit<br/>ai-seo<br/>site-arch<br/>programm<br/>schema<br/>content<br/>aso<br/>link-build"]
-    CRO["<b>CRO</b><br/><br/>cro<br/>signup<br/>onboarding<br/>popups<br/>paywalls"]
-    CC["<b>Content &amp; Copy</b><br/><br/>copywriting<br/>copy-edit<br/>cold-email<br/>emails<br/>social<br/>video<br/>image<br/>sms"]
-    PAID["<b>Paid &amp; Measurement</b><br/><br/>ads<br/>ad-creative<br/>ab-testing<br/>analytics"]
-    GR["<b>Growth &amp; Retention</b><br/><br/>referrals<br/>free-tools<br/>churn-prevent<br/>community<br/>lead-magnet<br/>co-mktg"]
-    GTM["<b>Sales &amp; GTM</b><br/><br/>revops<br/>sales-enable<br/>launch<br/>pricing<br/>competitors<br/>comp-profile<br/>directory<br/>prospecting"]
-    STRAT["<b>Strategy</b><br/><br/>mktg-ideas<br/>mktg-psych<br/>customer-research<br/>reverse-eng-mktg"]
-
-    SEO & CRO & CC & PAID & GR & GTM & STRAT --> XREF
-
-    XREF["<b>Skills cross-reference each other</b><br/>copywriting ↔ cro ↔ ab-testing<br/>revops ↔ sales-enablement ↔ cold-email<br/>seo-audit ↔ schema ↔ ai-seo<br/>customer-research → copywriting, cro, competitors"]
+서로 교차 참조: copywriting ↔ cro ↔ ab-testing · revops ↔ sales-enablement ↔ cold-email
+              seo-audit ↔ schema ↔ ai-seo · customer-research → copywriting, cro, competitors
 ```
 
 각 스킬의 **Related Skills** 절에서 연결 관계 전체를 볼 수 있습니다.
